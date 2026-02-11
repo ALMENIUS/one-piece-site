@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1000,
+        "gender": "male",
+        "name": "Monkey D. Luffy",
+        "job": "pirate",
+        "role": "captain",
+        "image": "luffy.jpg",
+        "bio": "Luffy will be the pirate king",
+        "weapon": "Gomu-Gomu devil fruit powers"
+    },
+    {
+        "id": 1001,
+        "gender": "male",
+        "name": "Roronoa Zoro",
+        "job": "hunter",
+        "role": "first mate",
+        "image": "Roronoa_Zoro.jpg",
+        "bio": "Zoro is a minority hunter",
+        "weapon": "swords"
+    },
+    {
+        "id": 1002,
+        "gender": "male",
+        "name": "Sanji",
+        "job": "chef",
+        "role": "second mate",
+        "image": "Sanji.jpg",
+        "bio": "Sanji is a simp chef",
+        "weapon": "legs"
+    },
+    {
+        "id": 1003,
+        "gender": "male",
+        "name": "Usopp",
+        "job": "liar",
+        "role": "a member",
+        "image": "Usopp.jpg",
+        "bio": "Usopp is a weak liar",
+        "weapon": "slingshot"
+    },
+    {
+        "id": 1004,
+        "gender": "female",
+        "name": "Nami",
+        "job": "thief",
+        "role": "navigator",
+        "image": "Nami.jpg",
+        "bio": "Nami is a greedy thief",
+        "weapon": "staff"
+    }
+]
